@@ -12,22 +12,13 @@
 **レスポンス**
 ```
 {
-  "nodes": {
-    "rootNode": <UUID0>,
-    "nodes": [
-      { "id": <UUID1>, "content": "content", "collapsed": true },
-      { "id": <UUID2>, "content": "content", "collapsed": true },
-      { "id": <UUID3>, "content": "content", "collapsed": true },
-    ]
-  },
-  "relations": {
-    "relations": [
-      { "id": <UUID0>, "childrenIds": [<UUID1>, <UUID3>] },
-      { "id": <UUID1>, "childrenIds": [<UUID2>] },
-      { "id": <UUID2>, "childrenIds": [] },
-      { "id": <UUID3>, "childrenIds": [] }
-    ]
-  }
+  "rootNode": <UUID0>,
+  "nodes": [
+    { "id : <UUID0>, "content": "content", "childrenIds": [<UUID1>, <UUID3>], "collapsed": true }
+    { "id": <UUID1>, "content": "content", "childrenIds": [<UUID2>], "collapsed": true },
+    { "id": <UUID2>, "content": "content", "childrenIds": [], "collapsed": true },
+    { "id": <UUID3>, "content": "content", "childrenIds": [], "collapsed": true },
+  ]
 }
 ```
 
@@ -53,10 +44,10 @@
 **リクエスト**  
 ```
 {
-  "node": { "id": <UUID>, "content": "content", "collapsed": true },
-  "relations": [
-    { "id": <UUID>, "childrenIds": [...] },
-    { "id": <UUID>, "childrenIds": [...] }
+  "nodes": [
+    { "id": <UUID1>, "content": "content", "childrenIds": [...], "collapsed": true },
+    { "id": <UUID2>, "content": "content", "childrenIds": [...], "collapsed": true },
+    { "id": <UUID3>, "content": "content", "childrenIds": [...], "collapsed": true },
   ]
 }
 ```
